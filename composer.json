@@ -46,7 +46,7 @@
         "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
         "ext-dom": "*",
         "ext-simplexml": "*",
-        "composer-plugin-api": "~2.9.0",
+        "composer-plugin-api": "~2.11.0",
         "composer-runtime-api": "~2.2.2",
         "composer/semver": "^3.4.4"
     },
